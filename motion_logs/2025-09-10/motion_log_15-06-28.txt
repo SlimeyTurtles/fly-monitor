@@ -1,0 +1,7 @@
+GUI Motion Detection Log - Session 15-06-28
+============================================================
+Date: 2025-09-10
+Stillness Threshold: 300 seconds
+Approaching Threshold: 30 seconds
+============================================================
+
